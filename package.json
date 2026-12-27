@@ -1,0 +1,13 @@
+{
+  "name": "@mturac/sabotage",
+  "version": "0.1.0",
+  "description": "Breaks the code you just changed and tells you which breaks your tests missed.",
+  "type": "module",
+  "bin": { "sabotage": "bin/sabotage.js" },
+  "files": ["bin", "src"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["mutation-testing", "testing", "ai-agents", "claude-code", "coding-agents", "cli"],
+  "repository": { "type": "git", "url": "git+https://github.com/mturacode/sabotage.git" },
+  "license": "MIT"
+}
