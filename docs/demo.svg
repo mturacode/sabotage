@@ -1,1 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 268" width="560" role="img" aria-label="shipping.js, two passing tests"><rect x=".5" y=".5" width="559" height="267" rx="12" fill="#101726" stroke="#2c3650"/><circle cx="24" cy="24" r="6" fill="#ff8288"/><circle cx="44" cy="24" r="6" fill="#f3bf63"/><circle cx="64" cy="24" r="6" fill="#66d19a"/><text x="280.0" y="29" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8c98b3">shipping.js, two passing tests</text><g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15"><text x="28" y="72" xml:space="preserve"><tspan fill="#9db2ff">$ </tspan><tspan fill="#e6ebf7">npx github:mturacode/sabotage</tspan></text><text x="28" y="96" xml:space="preserve"><tspan fill="#8c98b3">Running your tests once, unchanged: npm test</tspan></text><text x="28" y="120" xml:space="preserve"><tspan fill="#8c98b3">Breaking 4 things, one at a time. About 1s.</tspan></text><text x="28" y="144" xml:space="preserve"><tspan fill="#f3bf63">  shipping.js:4</tspan><tspan fill="#e6ebf7">  boundary</tspan></text><text x="28" y="168" xml:space="preserve"><tspan fill="#ff8288">  - if (total &gt;= FREE_FROM) return 0;</tspan></text><text x="28" y="192" xml:space="preserve"><tspan fill="#66d19a">  + if (total &gt; FREE_FROM) return 0;</tspan></text><text x="28" y="216" xml:space="preserve"><tspan fill="#e6ebf7"></tspan></text><text x="28" y="240" xml:space="preserve"><tspan fill="#ffffff" font-weight="700">Broke 4 things. Your tests missed 1.</tspan></text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 242" width="820" role="img"
+  font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" xml:space="preserve">
+  <title>Synthetic fixture · Free shipping at 100</title>
+  <style>
+    .after { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes show { 0%, 49.99% { opacity: 1 } 50%, 100% { opacity: 0 } }
+      .before { animation: show 16s infinite }
+      .after { animation: show 16s -8s infinite }
+    }
+  </style>
+  <rect width="820" height="242" rx="12" fill="#101726"/>
+  <path d="M0 49H820" stroke="#34415b"/>
+  <text x="460" y="31" fill="#b9c8e0" text-anchor="middle">Synthetic fixture · shipping.js</text>
+  <text x="24" y="78" fill="#edf3ff" font-size="14">$ npx --yes https://github.com/mturacode/sabotage/archive/refs/heads/main.tar.gz --max 1</text>
+  <g class="before">
+    <text x="24" y="31" fill="#ffca78" font-weight="bold">Before · 101 only</text>
+    <text x="794" y="31" fill="#ffca78" text-anchor="end">exit 1</text>
+    <text x="24" y="103" fill="#b9c8e0">  shipping.js:2  boundary</text>
+    <text x="24" y="126" fill="#ff9898">  - return total &gt;= 100;</text>
+    <text x="24" y="149" fill="#67e8b8">  + return total &gt; 100;</text>
+    <text x="24" y="172" fill="#b9c8e0"></text>
+    <text x="24" y="195" fill="#ffca78">Broke 1 thing. Your tests missed 1.</text>
+    <text x="24" y="218" fill="#b9c8e0">1 more possible break not tried. Raise the limit with --max.</text>
+  </g>
+  <g class="after">
+    <text x="24" y="31" fill="#67e8b8" font-weight="bold">After · 101 and 100</text>
+    <text x="794" y="31" fill="#67e8b8" text-anchor="end">exit 0</text>
+    <text x="24" y="129" fill="#67e8b8">+ test("100 gets free shipping", () => assert.equal(freeShipping(100), true));</text>
+    <text x="24" y="195" fill="#67e8b8">Broke 1 thing. Your tests caught it.</text>
+    <text x="24" y="218" fill="#b9c8e0">1 more possible break not tried. Raise the limit with --max.</text>
+  </g>
+</svg>
