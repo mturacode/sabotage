@@ -1,8 +1,26 @@
-# sabotage
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg">
+    <img src="docs/banner-light.svg" alt="sabotage: your tests pass, would they notice if the code broke?" width="100%">
+  </picture>
+</p>
 
-With no configuration or external mutation engine, `sabotage` runs any test command against your latest changes and mutates operators in JavaScript, TypeScript, Python, Go, Rust, Java, Kotlin, C#, PHP and Ruby.
+<p align="center">
+  <img src="https://img.shields.io/badge/license-MIT-2b50d8?style=flat-square" alt="MIT license">
+  <img src="https://img.shields.io/badge/dependencies-0-218a56?style=flat-square" alt="No dependencies">
+  <img src="https://img.shields.io/badge/node-20%2B-2b50d8?style=flat-square" alt="Node 20 or newer">
+  <img src="https://img.shields.io/badge/tests-any_command-2b50d8?style=flat-square" alt="Works with any test command">
+</p>
 
-![Synthetic shipping example. Testing 101 misses the change from >= to >. Testing 100 catches it.](docs/demo.svg)
+<p align="center"><a href="#use-it">Use it</a> · <a href="#make-the-agent-close-its-own-gaps">For agents</a> · <a href="#what-it-breaks">What it breaks</a> · <a href="#how-it-works">How it works</a> · <a href="#limits">Limits</a></p>
+
+Your agent says the tests pass. `sabotage` breaks the code it just changed, one small thing at a time, and shows you which breaks the tests never noticed.
+
+<p align="center"><img src="docs/demo.svg" alt="sabotage changes >= to > in shipping.js and two passing tests do not notice"></p>
+
+Someone who spends exactly 100 may or may not get free shipping, and no test would tell you.
+
+No config and no dependencies. It looks only at what you changed: uncommitted work first, otherwise your branch, otherwise the last commit.
 
 ## Use it
 
@@ -136,7 +154,7 @@ Run on [popquiz](https://github.com/mturacode/popquiz), it pointed at a line tha
 
 ## Other tools
 
-`sabotage` uses its own mutation rules. It runs your test command directly and requires no Stryker setup.
+The idea is mutation testing, and it is decades old. [Stryker](https://stryker-mutator.io) does it properly for JavaScript, C# and Scala, with far more kinds of change and real reports; use it when you want a score for a whole codebase. [Tautest](https://www.producthunt.com/p/tautest) puts a changed-lines workflow on top of Stryker. `sabotage` trades depth for having nothing to set up and working with any test command.
 
 ## Development
 
